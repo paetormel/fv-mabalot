@@ -162,6 +162,7 @@ export function getLocalBusinessJsonLd() {
           "@type": "Product",
           name: product.name,
           description: product.description,
+          image: absoluteUrl(product.image),
         },
       })),
     },

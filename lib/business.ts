@@ -25,6 +25,8 @@ export type Product = {
   tag: string;
   note?: string;
   description: string;
+  image: string;
+  imageAlt: string;
 };
 
 export const PRODUCTS: Product[] = [
@@ -33,6 +35,8 @@ export const PRODUCTS: Product[] = [
     name: "White Eggs",
     tag: "Eggs",
     note: "Per tray",
+    image: "/products/white-eggs.jpg",
+    imageAlt: "Tray of fresh white eggs from FV-Mabalot",
     description:
       "Fresh white chicken eggs for households, carinderias, and daily cooking needs.",
   },
@@ -41,6 +45,8 @@ export const PRODUCTS: Product[] = [
     name: "Red Eggs",
     tag: "Eggs",
     note: "Per tray",
+    image: "/products/red-eggs.jpg",
+    imageAlt: "Tray of fresh red-shelled eggs from FV-Mabalot",
     description:
       "Quality red-shelled eggs — a popular choice for local kitchens and food businesses.",
   },
@@ -48,6 +54,8 @@ export const PRODUCTS: Product[] = [
     id: "pugo",
     name: "Pugo",
     tag: "Specialty",
+    image: "/products/pugo.jpg",
+    imageAlt: "Fresh pugo quail eggs from FV-Mabalot",
     description:
       "Fresh quail eggs for snacks, skewers, and specialty Filipino dishes.",
   },
@@ -55,6 +63,8 @@ export const PRODUCTS: Product[] = [
     id: "balot",
     name: "Balot",
     tag: "Specialty",
+    image: "/products/balot.jpg",
+    imageAlt: "Balot from FV-Mabalot in Bantay, Ilocos Sur",
     description:
       "Available for retailers and stalls serving this well-loved local favorite.",
   },
@@ -62,6 +72,8 @@ export const PRODUCTS: Product[] = [
     id: "cooking-oil",
     name: "Cooking Oil",
     tag: "Pantry",
+    image: "/products/cooking-oil.jpg",
+    imageAlt: "Cooking oil available from FV-Mabalot",
     description:
       "Cooking oil available alongside our egg products for added convenience.",
   },

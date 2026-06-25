@@ -1,5 +1,3 @@
-import type { Metadata } from "next";
-
 import { ContactCTA } from "@/components/home/ContactCTA";
 import { ProductsGrid } from "@/components/products/ProductsGrid";
 import { Button } from "@/components/shared/Button";
@@ -7,12 +5,22 @@ import { Container } from "@/components/shared/Container";
 import { PageHeader } from "@/components/shared/PageHeader";
 import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
+import { createPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Products",
+export const metadata = createPageMetadata({
+  title: "Products — White Eggs, Red Eggs, Pugo, Balot & Cooking Oil",
   description:
-    "White and red eggs, pugo, balot, and cooking oil from FV-Mabalot in Bantay, Ilocos Sur. Contact us for current pricing.",
-};
+    "Browse FV-Mabalot products: white eggs, red eggs, pugo, balot, and cooking oil in Bantay, Ilocos Sur. Contact us for current pricing and availability.",
+  path: "/products",
+  keywords: [
+    "white eggs Bantay",
+    "red eggs Ilocos Sur",
+    "pugo eggs supplier",
+    "balot supplier Bantay",
+    "cooking oil Bantay",
+    "egg products Ilocos Sur",
+  ],
+});
 
 export default function ProductsPage() {
   return (

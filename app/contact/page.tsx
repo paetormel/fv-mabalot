@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import { Clock, MapPin, MessageCircle, Phone } from "lucide-react";
 
 import { Container } from "@/components/shared/Container";
@@ -7,12 +6,22 @@ import { ContactMap } from "@/components/contact/ContactMap";
 import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
 import { CONTACT } from "@/lib/business";
+import { createPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Contact",
+export const metadata = createPageMetadata({
+  title: "Contact FV-Mabalot — Call 0906 355 1752 | Bantay, Ilocos Sur",
   description:
-    "Contact FV-Mabalot in Bantay, Ilocos Sur for eggs, balot, pugo, and cooking oil. Call 0906 355 1752 or 0906 306 8210.",
-};
+    "Contact FV-Mabalot at Sitio Paa, Taleb, Bantay, Ilocos Sur. Call 0906 355 1752 or 0906 306 8210 for eggs, balot, pugo, and cooking oil orders.",
+  path: "/contact",
+  keywords: [
+    "FV-Mabalot contact",
+    "egg supplier phone Bantay",
+    "09063551752",
+    "09063068210",
+    "Sitio Paa Taleb Bantay",
+    "egg delivery Ilocos Sur",
+  ],
+});
 
 const contactMethods = [
   {

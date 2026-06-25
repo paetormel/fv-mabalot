@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import { BadgeCheck, Egg, Truck } from "lucide-react";
 
 import { ContactCTA } from "@/components/home/ContactCTA";
@@ -6,12 +5,20 @@ import { Container } from "@/components/shared/Container";
 import { PageHeader } from "@/components/shared/PageHeader";
 import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
+import { createPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "About",
+export const metadata = createPageMetadata({
+  title: "About FV-Mabalot — Local Egg Supplier in Bantay, Ilocos Sur",
   description:
-    "Learn about FV-Mabalot — a trusted local supplier of eggs, balot, pugo, and cooking oil in Bantay, Ilocos Sur.",
-};
+    "Learn about FV-Mabalot, a trusted supplier of white eggs, red eggs, pugo, balot, and cooking oil serving Bantay, Ilocos Sur and nearby communities.",
+  path: "/about",
+  keywords: [
+    "FV-Mabalot about",
+    "egg supplier Bantay",
+    "local egg business Ilocos Sur",
+    "Francis Mabalot",
+  ],
+});
 
 const values = [
   {

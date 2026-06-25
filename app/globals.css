@@ -1,26 +1,73 @@
 @import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --font-sans: var(--font-manrope);
+
+  /* Warm, farm-adjacent palette — no pure white surfaces */
+  --color-bg: #f3f1ec;
+  --color-surface: #faf9f7;
+  --color-surface-muted: #ebe8e1;
+  --color-surface-elevated: #fdfcfa;
+
+  --color-text: #1a1814;
+  --color-text-secondary: #5c574f;
+  --color-text-muted: #8a847a;
+
+  --color-accent: #a16207;
+  --color-accent-hover: #854d0e;
+  --color-accent-subtle: #fef9ee;
+  --color-accent-border: #f5e6c8;
+
+  --color-border: #e8e4dc;
+  --color-border-strong: #d6d0c4;
+
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.25rem;
+
+  --shadow-sm: 0 1px 2px rgb(26 24 20 / 0.04);
+  --shadow-md: 0 4px 16px rgb(26 24 20 / 0.06);
+  --shadow-lg: 0 12px 40px rgb(26 24 20 / 0.08);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-bg: var(--color-bg);
+  --color-surface: var(--color-surface);
+  --color-surface-muted: var(--color-surface-muted);
+  --color-text: var(--color-text);
+  --color-text-secondary: var(--color-text-secondary);
+  --color-text-muted: var(--color-text-muted);
+  --color-accent: var(--color-accent);
+  --color-accent-hover: var(--color-accent-hover);
+  --color-accent-subtle: var(--color-accent-subtle);
+  --color-accent-border: var(--color-accent-border);
+  --color-border: var(--color-border);
+  --color-border-strong: var(--color-border-strong);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: var(--color-accent-subtle);
+  color: var(--color-accent-hover);
+}
+
+.leaflet-container {
+  z-index: 0;
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+.leaflet-control-attribution {
+  font-size: 10px;
 }
